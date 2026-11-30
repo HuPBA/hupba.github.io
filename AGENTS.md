@@ -17,6 +17,8 @@ Web estàtica del grup de recerca HuPBA (Human Pose Recovery and Behavior Analys
 - `data/people.json`: **font de veritat de les persones** (vegeu més avall). les pàgines (Home i People) es generen d'aquí.
 - `scripts/`: validació i generació.
 - `.claude/agents/`: agents especialitzats (disseny i accessibilitat; recerca d'informació).
+- `.claude/skills/`: guies de treball (`guia-web`, `modificar-disseny`, `modificar-contingut`, `gestionar-persones`, `publicar-canvis`, `dades-privades`); `CONTRIBUTING.md`: entrada per a col·laboradors.
+- `scripts/check_privacy.py`: comprova que no hi ha correus, secrets ni carpetes privades al repositori (també al CI).
 
 ## Persones: model de dades (`data/people.json`)
 Cada persona: `id` (slug únic), `name`, `aliases`, `status` (`current`/`former`), `roles[]` (`role`, `from`, `to`, **`source`** obligatòria), `website`, `links` (scholar, dblp, orcid, github, linkedin…), `photo`, `affiliation`, `notes`, `verified` (data AAAA-MM-DD de l'última verificació, o `null`).
@@ -36,6 +38,7 @@ python3 scripts/validate_people.py            # esquema, duplicats, contradiccio
 python3 scripts/validate_people.py --online   # a més, comprova que les webs responen
 python3 scripts/build_site.py                 # regenera les pàgines HTML
 python3 scripts/build_site.py --check         # falla si alguna pàgina no està al dia
+python3 scripts/check_privacy.py              # correus, secrets, carpetes privades
 ```
 Abans de cada commit: validar i regenerar. El CI (`.github/workflows/validate.yml`) ho comprova.
 
