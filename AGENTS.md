@@ -2,6 +2,19 @@
 
 Instruccions per a qualsevol agent o persona que treballi en aquest repositori. És la **font de veritat** de les normes de treball; `CLAUDE.md` només hi afegeix detalls específics de Claude Code, i `DESIGN.md` recull les decisions de disseny.
 
+## Abans de començar (qualsevol agent)
+Llegeix, per aquest ordre, **abans de modificar res**: aquest fitxer → `DESIGN.md` → `.claude/skills/guia-web/SKILL.md` → la guia de la teva tasca. Les guies són fitxers Markdown normals a `.claude/skills/<nom>/SKILL.md`: si el teu agent no carrega *skills* automàticament, **obre'ls tu**.
+
+| Tasca | Guia |
+|---|---|
+| Disseny, colors, components | `.claude/skills/modificar-disseny/SKILL.md` |
+| Textos de Research / Projects / Events / Home, pàgines noves | `.claude/skills/modificar-contingut/SKILL.md` |
+| Persones i fotos | `.claude/skills/gestionar-persones/SKILL.md` |
+| Validar, branca/PR, publicar | `.claude/skills/publicar-canvis/SKILL.md` |
+| Dades que no poden ser al repositori | `.claude/skills/dades-privades/SKILL.md` |
+
+Els rols especialitzats són a `.claude/agents/` (`investigador.md`, `dissenyador-accessibilitat.md`); també es poden fer servir com a instruccions de rol en altres eines.
+
 ## Què és això
 Web estàtica del grup de recerca HuPBA (Human Pose Recovery and Behavior Analysis, Universitat de Barcelona / Computer Vision Center), publicada amb GitHub Pages a https://hupba.github.io/. HTML + CSS pla, generat per scripts de Python sense dependències (`scripts/build_site.py`).
 
