@@ -36,3 +36,4 @@ Fitxers font: `templates/page.html` (estructura comuna), `content/*.html` (cos d
 | 2026-11-20 | Substituït el format serif acadèmic per un disseny modern: degradats, il·lustració pròpia, menú visible; descartades la landing tipus Stanford i la plantilla clàssica tipus Willow | Preferència de Xavier: modern i viu, però no landing amb menús amagats |
 | 2026-11-20 | Pàgines generades des de `templates/` + `content/` | Una sola capçalera i peu; menys duplicació |
 | 2026-11-30 | Research reescrita amb el text aportat per Xavier Baró (6 línies de recerca + aplicacions); eliminada la subsecció del subgrup topològic de 2023 (membres antics) | Text oficial del grup; el contingut antic estava desactualitzat |
+| 2026-11-30 | Research estilitzada: entradilla, línies numerades 01–06 amb degradat d'accent, aplicacions com a etiquetes (`.chips`) i destacat final (`.callout`) | Més vida visual sense targetes de plantilla; reutilitza el llenguatge de línies d'accent i degradats |
