@@ -17,7 +17,8 @@
       "website": "https://sergioescalera.com",
       "links": {
         "scholar": "https://scholar.google.com/citations?user=oI6AIkMAAAAJ",
-        "dblp": "http://dblp.uni-trier.de/pers/hd/e/Escalera:Sergio.html"
+        "dblp": "http://dblp.uni-trier.de/pers/hd/e/Escalera:Sergio.html",
+        "cvc": "http://www.cvc.uab.es/team/?action=profile&id=352"
       },
       "photo": "sergio_Escalera-1021x1024.jpg",
       "affiliation": "Universitat de Barcelona",
@@ -38,7 +39,9 @@
         }
       ],
       "website": "https://www.linkedin.com/in/meysam-madadi-99601956/",
-      "links": {},
+      "links": {
+        "cvc": "http://www.cvc.uab.es/team/?action=profile&id=2274"
+      },
       "photo": "meysam.jpg",
       "affiliation": "Universitat de Barcelona",
       "notes": "Web personal no localitzada; només LinkedIn.",
@@ -58,30 +61,12 @@
         }
       ],
       "website": "https://scholar.google.com/citations?user=n4BtpPsAAAAJ&hl=en",
-      "links": {},
+      "links": {
+        "cvc": "http://www.cvc.uab.es/team/?action=profile&id=1628"
+      },
       "photo": "clapes.png",
       "affiliation": "Universitat de Barcelona",
       "notes": "Només Google Scholar com a web.",
-      "verified": null
-    },
-    {
-      "id": "julio-jacques",
-      "name": "Julio C. S. Jacques",
-      "aliases": [],
-      "status": "current",
-      "roles": [
-        {
-          "role": "senior-member",
-          "from": null,
-          "to": null,
-          "source": "https://web.archive.org/web/20260717172342/https://hupba.com/"
-        }
-      ],
-      "website": "https://sites.google.com/view/juliojj",
-      "links": {},
-      "photo": "julio-1.png",
-      "affiliation": "Universitat de Barcelona",
-      "notes": "",
       "verified": null
     },
     {
@@ -138,7 +123,9 @@
         }
       ],
       "website": "https://hunorlaczko.github.io/",
-      "links": {},
+      "links": {
+        "cvc": "http://www.cvc.uab.es/team/?action=profile&id=4194"
+      },
       "photo": "hunor.jpg",
       "affiliation": "Universitat de Barcelona",
       "notes": "",
@@ -268,7 +255,7 @@
       "id": "sorina-smeureanu",
       "name": "Sorina Smeureanu",
       "aliases": [],
-      "status": "current",
+      "status": "former",
       "roles": [
         {
           "role": "phd-student",
@@ -281,14 +268,14 @@
       "links": {},
       "photo": "sorina.jpg",
       "affiliation": "Universitat de Barcelona",
-      "notes": "No surt a la pàgina d'estudiants del director; mantinguda per decisió de Xavier (2026-11-20).",
+      "notes": "Mogut a antic per indicació de Xavier Baró (2026-11-30); data de fi per determinar.",
       "verified": null
     },
     {
       "id": "yudong-yan",
       "name": "Yudong Yan",
       "aliases": [],
-      "status": "current",
+      "status": "former",
       "roles": [
         {
           "role": "phd-student",
@@ -301,7 +288,7 @@
       "links": {},
       "photo": "yudong-207x300-1.png",
       "affiliation": "Universitat de Barcelona",
-      "notes": "No surt a la font del director; mantingut per decisió de Xavier.",
+      "notes": "Mogut a antic per indicació de Xavier Baró (2026-11-30); data de fi per determinar.",
       "verified": null
     },
     {
@@ -328,7 +315,7 @@
       "id": "guillem-martinez",
       "name": "Guillem Martínez",
       "aliases": [],
-      "status": "current",
+      "status": "former",
       "roles": [
         {
           "role": "phd-student",
@@ -341,14 +328,14 @@
       "links": {},
       "photo": "guillem.jpg",
       "affiliation": "Universitat de Barcelona",
-      "notes": "No surt a la font del director; mantingut per decisió de Xavier.",
+      "notes": "Mogut a antic per indicació de Xavier Baró (2026-11-30); data de fi per determinar.",
       "verified": null
     },
     {
       "id": "johnny-nunez",
       "name": "Johnny Núñez",
       "aliases": [],
-      "status": "current",
+      "status": "former",
       "roles": [
         {
           "role": "phd-student",
@@ -361,7 +348,7 @@
       "links": {},
       "photo": "johnny.jpg",
       "affiliation": "Universitat de Barcelona",
-      "notes": "No surt a la font del director; mantingut per decisió de Xavier.",
+      "notes": "Mogut a antic per indicació de Xavier Baró (2026-11-30); data de fi per determinar.",
       "verified": null
     },
     {
@@ -440,10 +427,12 @@
         }
       ],
       "website": "https://barquerogerman.github.io/",
-      "links": {},
+      "links": {
+        "cvc": "http://www.cvc.uab.es/team/?action=profile&id=4088"
+      },
       "photo": "GermanB1.jpg",
       "affiliation": "Universitat de Barcelona",
-      "notes": "Doctorat per la UB (tesi On the Move: Towards Realistic and Controllable Human Motion Generation, dirigida per Sergio Escalera i Cristina Palmero). Segons la seva web, doctor el 2025; el repositori UB data la publicació el 2026-01-30 (https://hdl.handle.net/2445/228711). Data exacta de defensa no confirmada.",
+      "notes": "Doctorat per la UB (tesi On the Move: Towards Realistic and Controllable Human Motion Generation, dirigida per Sergio Escalera i Cristina Palmero). Segons la seva web, doctor el 2025; el repositori UB data la publicació el 2026-01-30 (https://hdl.handle.net/2445/228711). Data exacta de defensa no confirmada. La pàgina del CVC encara el llista com a membre (no actualitzada).",
       "verified": "2026-11-20"
     },
     {
@@ -514,20 +503,26 @@
       "id": "marc-oliu",
       "name": "Marc Oliu",
       "aliases": [],
-      "status": "former",
+      "status": "current",
       "roles": [
         {
           "role": "phd-student",
           "from": null,
           "to": null,
           "source": "https://sergioescalera.com/students/"
+        },
+        {
+          "role": "senior-member",
+          "from": null,
+          "to": null,
+          "source": "https://www.linkedin.com/in/marc-oliu-sim%C3%B3n-78146540/"
         }
       ],
       "website": "https://www.linkedin.com/in/marc-oliu-sim%C3%B3n-78146540/",
       "links": {},
       "photo": "marc_oliu.jpg",
       "affiliation": "Universitat de Barcelona",
-      "notes": "",
+      "notes": "Antic doctorand (font: web del director); membre sènior per indicació de Xavier Baró (2026-11-30).",
       "verified": null
     },
     {

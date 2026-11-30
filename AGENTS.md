@@ -23,7 +23,7 @@ Cada persona: `id` (slug únic), `name`, `aliases`, `status` (`current`/`former`
 Rols vàlids: `director`, `senior-member`, `postdoc`, `phd-student`, `master-student`, `research-assistant`, `visiting`, `collaborator`. El rol actual és l'**últim** de la llista; si `status` és `current`, no pot tenir `to`.
 
 ### Com es recull i es manté la informació
-1. **Fonts, per ordre de preferència**: web personal de la persona → perfils acadèmics (ORCID, DBLP, Google Scholar, Semantic Scholar/OpenAlex) → web del director (sergioescalera.com/students/) → web de la UB/CVC → web antiga de HuPBA (Wayback).
+1. **Fonts, per ordre de preferència**: web personal de la persona → perfils acadèmics (ORCID, DBLP, Google Scholar, Semantic Scholar/OpenAlex) → web del director (sergioescalera.com/students/) → web de la UB/CVC (http://www.cvc.uab.es/research-lines/hupba/; perfils a `links.cvc`) → web antiga de HuPBA (Wayback).
 2. L'agent d'investigació (`.claude/agents/investigador.md`) **proposa** canvis amb font i nivell de confiança; no els aplica sense revisió humana.
 3. Un canvi només es considera verificat quan hi ha una font pública que el sosté: llavors s'actualitza `verified`.
 4. **Contradiccions**: si dues fonts discrepen (rol, dates, pertinença), no es tria en silenci: s'anota a `notes` i s'escala a una persona.

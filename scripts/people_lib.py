@@ -5,7 +5,7 @@ DATA = ROOT / "data" / "people.json"
 ROLES = ["director", "senior-member", "postdoc", "phd-student", "master-student",
          "research-assistant", "visiting", "collaborator"]
 STATUS = ["current", "former"]
-LINK_KEYS = ["scholar", "dblp", "orcid", "github", "linkedin", "semanticscholar", "openalex"]
+LINK_KEYS = ["scholar", "dblp", "orcid", "github", "linkedin", "semanticscholar", "openalex", "cvc"]
 
 def load():
     return json.loads(DATA.read_text(encoding="utf-8"))["people"]
