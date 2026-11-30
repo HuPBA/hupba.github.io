@@ -33,9 +33,9 @@ Web **estàtica i pública** del grup de recerca HuPBA (UB / CVC), publicada amb
 Els fitxers de l'arrel i el seu `content/*.html` tenen el mateix nom: **edita sempre el de `content/`** (excepte People, que surt de `people.json`).
 
 ## Informació que mostra cada pàgina
-- **Home**: banda amb el nom, l'expansió i una frase; Research (2 línies), Projects (3), People (cares dels membres actuals amb foto). Text a `content/home.html` i hero a `HOME_HERO` de `build_site.py`.
+- **Home**: banda amb el nom, l'expansió i una frase; Research (frase + les 6 línies de recerca amb enllaç a l'ancora de Research), Projects (3), People (cares dels membres actuals amb foto). Text a `content/home.html` i hero a `HOME_HERO` de `build_site.py`.
 - **People**: generada de `people.json`, agrupada per **Head of the group / Senior members / PhD students / Other members / Former members**.
-- **Research**: línies de recerca (ara: Topological and Geometrical Deep Learning).
+- **Research**: introducció, 6 línies de recerca numerades (`id` d'ancora per línia), aplicacions i contribució oberta.
 - **Projects**: projectes amb any i, quan es coneix, finançador.
 - **Events**: Reading group in theoretical deep learning.
 - **No existeixen** (i no s'hi enllaça): Publications, News, HuPBA Seminar, Human Motion Modeling. Principi 3 de `DESIGN.md`: una secció sense contingut real no existeix.

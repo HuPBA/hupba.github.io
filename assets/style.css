@@ -70,3 +70,8 @@ footer{border-top:1px solid var(--line);padding:1.5rem 0 2.5rem;color:var(--mute
 .chips li{padding:.4rem .9rem;border-radius:999px;background:var(--soft);border:1px solid var(--line);font-weight:500;font-size:.95rem}
 .callout{margin:0;padding:1.3rem 1.5rem;border-radius:14px;border-left:4px solid var(--g2);background:linear-gradient(135deg,color-mix(in srgb,var(--g2) 12%,var(--bg)),color-mix(in srgb,var(--g3) 10%,var(--bg)));font-size:1.05rem}
 @media(prefers-reduced-motion:no-preference){.chips li{transition:transform .15s,border-color .15s}.chips li:hover{transform:translateY(-2px);border-color:var(--g3)}}
+.lines.compact{gap:1.2rem 2.5rem;margin-top:1rem}
+.lines.compact>div::before{font-size:1.7rem}
+.lines.compact h3{margin:0}
+.lines.compact h3 a{color:var(--fg);text-decoration:none}
+.lines.compact h3 a:hover{color:var(--accent);text-decoration:underline}

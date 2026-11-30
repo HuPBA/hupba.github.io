@@ -43,7 +43,7 @@ HOME_HERO = '''<section class="hero">
     <div class="hero-text">
       <h1>HuPBA</h1>
       <p class="expand">Human Pose Recovery and Behavior Analysis</p>
-      <p>A multidisciplinary research group in deep learning and computer vision, led by <a href="https://sergioescalera.com" rel="noopener">Sergio Escalera</a>, at the <a href="https://mat.ub.edu/en" rel="noopener">Universitat de Barcelona</a> and the <a href="https://cvc.uab.es" rel="noopener">Computer Vision Center</a>.</p>
+      <p>A research group in human-centered AI, computer vision, and multimodal machine learning, led by <a href="https://sergioescalera.com" rel="noopener">Sergio Escalera</a>, at the <a href="https://mat.ub.edu/en" rel="noopener">Universitat de Barcelona</a> and the <a href="https://cvc.uab.es" rel="noopener">Computer Vision Center</a>.</p>
     </div>
     <img class="motif" src="assets/img/motif.svg" alt="" width="220" height="250">
   </div>
