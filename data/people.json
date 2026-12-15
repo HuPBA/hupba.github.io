@@ -60,12 +60,13 @@
           "source": "https://sergioescalera.com/students/"
         }
       ],
-      "website": "https://scholar.google.com/citations?user=n4BtpPsAAAAJ&hl=en",
+      "website": "https://aclapes.github.io",
       "links": {
+        "scholar": "https://scholar.google.com/citations?user=n4BtpPsAAAAJ&hl=en",
         "cvc": "http://www.cvc.uab.es/team/?action=profile&id=1628"
       },
       "photo": "clapes.png",
-      "affiliation": "Universitat de Barcelona",
+      "affiliation": "Universitat de Barcelona / Computer Vision Center",
       "notes": "Només Google Scholar com a web.",
       "verified": null
     },
